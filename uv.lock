@@ -385,12 +385,25 @@ wheels = [
 ]
 
 [[package]]
+name = "pelican-i18n-subsites"
+version = "1.0.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pelican" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ce/1e/e5b862b9fca0d792ee61ab0af7f0d05471587983141fcf59a03d58dd7bcb/pelican_i18n_subsites-1.0.0.tar.gz", hash = "sha256:fdde5b23b79ceea9b2b640695eceb666e66688ba618a9aa9f99053e546092e93", size = 13550, upload-time = "2025-05-26T19:16:39.346Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b8/2a/67872fc6bf3b89d47128b86ab8218a077c11dc89e08175450db47d435167/pelican_i18n_subsites-1.0.0-py3-none-any.whl", hash = "sha256:443818256caea963c58c95de13c687bc064f84ddd879ce10f13c108b08e4bd0d", size = 11914, upload-time = "2025-05-26T19:16:38.123Z" },
+]
+
+[[package]]
 name = "portfolio"
 version = "1.0.0"
 source = { virtual = "." }
 dependencies = [
     { name = "libsass" },
     { name = "pelican" },
+    { name = "pelican-i18n-subsites" },
     { name = "pycountry" },
     { name = "requests" },
     { name = "rjsmin" },
@@ -401,6 +414,7 @@ dependencies = [
 requires-dist = [
     { name = "libsass", specifier = ">=0.21.0" },
     { name = "pelican", specifier = ">=4.7.2" },
+    { name = "pelican-i18n-subsites", specifier = ">=1.0.0" },
     { name = "pycountry", specifier = ">=22.3.5" },
     { name = "requests", specifier = ">=2.31.0" },
     { name = "rjsmin", specifier = ">=1.2.0" },
