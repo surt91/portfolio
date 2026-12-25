@@ -1,8 +1,0 @@
-[build]
-  command = "git submodule update --init --recursive --depth=1 && pip install -q uv && uv run --locked make publish"
-  publish = "output"
-  branch = "master"
-
-[context.branch-deploy]
-  command = "echo"
-  publish = "."

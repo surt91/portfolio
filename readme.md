@@ -2,7 +2,8 @@
 
 [![Makefile CI](https://github.com/surt91/portfolio/actions/workflows/main.yml/badge.svg)](https://github.com/surt91/portfolio/actions/workflows/main.yml)
 
-Visit it at [academic.schawe.me](https://academic.schawe.me).
+Visit it at [academic.schawe.me](https://academic.schawe.me). It is hosted on GitHub Pages:
+every push to `master` is built and deployed by [`main.yml`](.github/workflows/main.yml).
 
 ## :hammer_and_wrench: Setup
 
@@ -14,7 +15,6 @@ Ensure that [`uv`](https://docs.astral.sh/uv/) is available.
 4. `uv run make publish`
 5. upload the static files in the `output` directory to some web server
     * [GitHub pages](https://pages.github.com/) using [`.github/workflows/main.yml`](.github/workflows/main.yml)
-    * [Netlify](https://www.netlify.com/) using [`netlify.toml`](netlify.toml)
     * An Apache server using the [`apache-vhost.conf`](apache-vhost.conf) example
 
 ## :writing_hand: Usage

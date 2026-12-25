@@ -35,7 +35,6 @@ ROOT_FILES = {
     'extra/BingSiteAuth.xml': 'BingSiteAuth.xml',
     'extra/cname': 'CNAME',
     'extra/robots.txt': 'robots.txt',
-    'extra/_headers': '_headers',
     'extra/legacy_redirect.html': 'en/index.html',
 }
 STATIC_PATHS = [*ROOT_FILES, 'extra/icons', 'img', 'pdf']
