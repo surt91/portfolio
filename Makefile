@@ -10,16 +10,16 @@ help:
 	@echo 'make clean                  remove the generated files'
 
 html:
-	pelican -s pelicanconf.py
+	python -m pelican -s pelicanconf.py
 
 publish:
-	pelican -s publishconf.py
+	python -m pelican -s publishconf.py
 
 devserver:
-	pelican -s pelicanconf.py --autoreload --listen --port $(PORT)
+	python -m pelican -s pelicanconf.py --autoreload --listen --port $(PORT)
 
 refresh-doi:
-	DOI_REFRESH=1 pelican -s pelicanconf.py
+	DOI_REFRESH=1 python -m pelican -s pelicanconf.py
 
 clean:
 	rm -rf output
