@@ -1,5 +1,5 @@
 [build]
-  command = "git submodule update --init --recursive --depth=1 && pip install -q uv && uv sync && uv run make publish"
+  command = "git submodule update --init --recursive --depth=1 && pip install -q uv && uv run --locked make publish"
   publish = "output"
   branch = "master"
 

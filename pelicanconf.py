@@ -1,10 +1,7 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*- #
-from __future__ import unicode_literals
+from themes.purepelican.settings import *
 
 AUTHOR = 'Hendrik Schawe'
 SITENAME = 'Hendrik Schawe'
-# SITESUBTITLE = 'lorem ipsum dolor sit amet'
 SITEURL = 'https://academic.schawe.me'
 
 from events import EVENTS
@@ -12,26 +9,12 @@ from publications import PUBLICATIONS, PREPRINTS
 from documents import DOCUMENTS
 import portfolio_sitemap
 
-TYPOGRIFY = True
-
-DATE_FORMATS = {
-    'de': '%d.%m.%Y',
-    'en': '%m/%d/%Y',
-}
-
-DEFAULT_METADATA = {
-    'status': 'draft',
-}
-
-THEME = 'themes/purepelican'
-from themes.purepelican.settings import *
 SINGLE_PAGE = True
 DIRECT_TEMPLATES = ('index', '404')
 FAVICON_SVG = '/img/logo.svg'
 
-PLUGIN_PATHS = ['plugins']
 PLUGINS = [
-    "assets",
+    "theme_assets",
     "i18n_subsites",
     "doi_details",
     portfolio_sitemap,
@@ -42,55 +25,29 @@ I18N_SUBSITES = {
     'de': {
         'SITE_DESCRIPTION': 'Hendrik Schawe',
     },
-    # 'en': {
-    #     'SITE_DESCRIPTION': 'Hendrik Schawe',
-    # },
 }
 
-JINJA_ENVIRONMENT = {"extensions": ['jinja2.ext.i18n']}
-
-READERS = {"html": None}
-STATIC_PATHS = [
-    'extra/manifest.json',
-    'extra/favicon.ico',
-    'extra/icons',
-    'extra/googlee1eadb2ddedaa639.html',
-    'extra/BingSiteAuth.xml',
-    'extra/cname',
-    'extra/robots.txt',
-    'extra/_headers',
-    'extra/legacy_redirect.html',
-    'img',
-    'pdf',
-]
-
-EXTRA_PATH_METADATA = {
-    'extra/manifest.json': {'path': 'manifest.json'},
-    'extra/favicon.ico': {'path': 'favicon.ico'},
-    'extra/googlee1eadb2ddedaa639.html': {'path': 'googlee1eadb2ddedaa639.html'},
-    'extra/BingSiteAuth.xml': {'path': 'BingSiteAuth.xml'},
-    'extra/cname': {'path': 'CNAME'},
-    'extra/robots.txt': {'path': 'robots.txt'},
-    'extra/_headers': {'path': '_headers'},
-    'extra/legacy_redirect.html': {'path': 'en/index.html'},
+# files in content/extra, which belong to the root directory
+ROOT_FILES = {
+    'extra/manifest.json': 'manifest.json',
+    'extra/favicon.ico': 'favicon.ico',
+    'extra/googlee1eadb2ddedaa639.html': 'googlee1eadb2ddedaa639.html',
+    'extra/BingSiteAuth.xml': 'BingSiteAuth.xml',
+    'extra/cname': 'CNAME',
+    'extra/robots.txt': 'robots.txt',
+    'extra/_headers': '_headers',
+    'extra/legacy_redirect.html': 'en/index.html',
 }
+STATIC_PATHS = [*ROOT_FILES, 'extra/icons', 'img', 'pdf']
+EXTRA_PATH_METADATA = {source: {'path': target} for source, target in ROOT_FILES.items()}
 
 SITE_DESCRIPTION = 'Hendrik Schawe'
 FEATURED_IMAGE = 'https://academic.schawe.me/img/portrait.jpg'
 
-PATH = 'content'
-
-# committed cache of the publication data, update with DOI_REFRESH=1 make html
+# committed cache of the publication data, update with make refresh-doi
 DOI_CACHE = 'doi_cache.json'
 
 TIMEZONE = 'Europe/Berlin'
-
-# Feed generation is usually not desired when developing
-FEED_ALL_ATOM = None
-CATEGORY_FEED_ATOM = None
-TRANSLATION_FEED_ATOM = None
-AUTHOR_FEED_ATOM = None
-AUTHOR_FEED_RSS = None
 
 # Social widget
 # (linktext, link, [font awesome symbol])
@@ -106,7 +63,6 @@ SOCIAL = (
 )
 
 DEFAULT_PAGINATION = 3
-LOAD_CONTENT_CACHE = False
 
-# Uncomment following line if you want document-relative URLs when developing
+# document-relative URLs when developing
 RELATIVE_URLS = True
