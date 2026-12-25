@@ -170,7 +170,7 @@ PUBLICATIONS = [
     {
         "doi": "10.1088/1751-8121/acd829",
         "arxiv": "2303.08535",
-        "pdf": "2023_relaxbox_JPA.pdf",
+        "pdf": "pp_relaxbox.pdf",
         "comment": "the published version is explicitly forbidden, but the accepted manuscript is explicitly allowed without embargo (https://publishingsupport.iopscience.iop.org/questions/quick-check-guide-current-author-rights-policy/)",
     },
     {
