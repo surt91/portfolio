@@ -19,8 +19,3 @@ CATEGORY_FEED_ATOM = 'feeds/{slug}.atom.xml'
 
 # we still need to copy some css files manually as a bugfix and may not delete
 # DELETE_OUTPUT_DIRECTORY = True
-
-# Following items are often useful when publishing
-
-#DISQUS_SITENAME = ""
-GOOGLE_ANALYTICS = ""

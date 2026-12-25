@@ -10,6 +10,7 @@ SITEURL = 'https://academic.schawe.me'
 from events import EVENTS
 from publications import PUBLICATIONS, PREPRINTS
 from documents import DOCUMENTS
+import portfolio_sitemap
 
 TYPOGRIFY = True
 
@@ -24,12 +25,16 @@ DEFAULT_METADATA = {
 
 THEME = 'themes/purepelican'
 from themes.purepelican.settings import *
+SINGLE_PAGE = True
+DIRECT_TEMPLATES = ('index', '404')
+FAVICON_SVG = '/img/logo.svg'
 
 PLUGIN_PATHS = ['plugins']
 PLUGINS = [
     "assets",
     "i18n_subsites",
     "doi_details",
+    portfolio_sitemap,
 ]
 
 DEFAULT_LANG = "en"
@@ -52,7 +57,6 @@ STATIC_PATHS = [
     'extra/googlee1eadb2ddedaa639.html',
     'extra/BingSiteAuth.xml',
     'extra/cname',
-    'extra/sitemap.xml',
     'extra/robots.txt',
     'extra/_headers',
     'extra/legacy_redirect.html',
@@ -66,7 +70,6 @@ EXTRA_PATH_METADATA = {
     'extra/googlee1eadb2ddedaa639.html': {'path': 'googlee1eadb2ddedaa639.html'},
     'extra/BingSiteAuth.xml': {'path': 'BingSiteAuth.xml'},
     'extra/cname': {'path': 'CNAME'},
-    'extra/sitemap.xml': {'path': 'sitemap.xml'},
     'extra/robots.txt': {'path': 'robots.txt'},
     'extra/_headers': {'path': '_headers'},
     'extra/legacy_redirect.html': {'path': 'en/index.html'},
@@ -76,6 +79,9 @@ SITE_DESCRIPTION = 'Hendrik Schawe'
 FEATURED_IMAGE = 'https://academic.schawe.me/img/portrait.jpg'
 
 PATH = 'content'
+
+# committed cache of the publication data, update with DOI_REFRESH=1 make html
+DOI_CACHE = 'doi_cache.json'
 
 TIMEZONE = 'Europe/Berlin'
 

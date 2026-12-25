@@ -28,6 +28,7 @@ help:
 	@echo '   make html                           (re)generate the web site          '
 	@echo '   make clean                          remove the generated files         '
 	@echo '   make regenerate                     regenerate files upon modification '
+	@echo '   DOI_REFRESH=1 make html             update the cached publication data   '
 	@echo '   make publish                        generate using production settings '
 	@echo '   make serve [PORT=8000]              serve site at http://localhost:8000'
 	@echo '   make serve-global [SERVER=0.0.0.0]  serve (as root) to $(SERVER):80    '
@@ -41,10 +42,7 @@ help:
 	@echo '                                                                          '
 
 assets:
-	# the following line avoids an issue of the assest and i18n_subsites plugins
-	mkdir -p output/theme/
-	cp -r themes/purepelican/static/* output/theme/
-	# remove as soon as fixed
+	python themes/purepelican/build_assets.py $(OUTPUTDIR)
 
 html: assets
 	$(PELICAN) $(INPUTDIR) -o $(OUTPUTDIR) -s $(CONFFILE) $(PELICANOPTS)
@@ -52,7 +50,7 @@ html: assets
 clean:
 	[ ! -d $(OUTPUTDIR) ] || rm -rf $(OUTPUTDIR)
 
-regenerate:
+regenerate: assets
 	$(PELICAN) -r $(INPUTDIR) -o $(OUTPUTDIR) -s $(CONFFILE) $(PELICANOPTS)
 
 serve:
@@ -85,4 +83,4 @@ github: publish
 	git push origin $(GITHUB_PAGES_BRANCH)
 
 
-.PHONY: html help clean regenerate serve serve-global devserver publish github
+.PHONY: assets html help clean regenerate serve serve-global devserver publish github

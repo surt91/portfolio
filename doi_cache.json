@@ -1,0 +1,1363 @@
+{
+ "arxiv:1512.08554": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:1512.08554 [cond-mat.dis-nn]",
+  "title": "Phase Transitions of Traveling Salesperson Problems solved with Linear Programming and Cutting Planes",
+  "year": "2015"
+ },
+ "arxiv:1702.02821": {
+  "authors": "Hendrik Schawe, Roman Bleim, Alexander K. Hartmann",
+  "long": "arxiv:1702.02821 [cond-mat.dis-nn]",
+  "title": "Phase Transitions of the Typical Algorithmic Complexity of the Random Satisfiability Problem Studied with Linear Programming",
+  "year": "2017"
+ },
+ "arxiv:1709.02638": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann, Satya N. Majumdar",
+  "long": "arxiv:1709.02638 [cond-mat.stat-mech]",
+  "title": "Convex Hulls of Random Walks in Higher Dimensions: A Large Deviation Study",
+  "year": "2017"
+ },
+ "arxiv:1803.08015": {
+  "authors": "M. Jungsbluth, J. Thiele, Y. Winter, H. Schawe, A. K. Hartmann",
+  "long": "arxiv:1803.08015 [physics.bio-ph]",
+  "title": "Vertebrate pollinators: phase transition in a time-dependent generalized traveling-salesperson problem",
+  "year": "2018"
+ },
+ "arxiv:1804.02371": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann, Satya N. Majumdar",
+  "long": "arxiv:1804.02371 [cond-mat.stat-mech]",
+  "title": "Large Deviations of Convex Hulls of Self-Avoiding Random Walks",
+  "year": "2018"
+ },
+ "arxiv:1806.08681": {
+  "authors": "Hendrik Schawe, Jitesh Kumar Jha, Alexander K. Hartmann",
+  "long": "arxiv:1806.08681 [cond-mat.dis-nn]",
+  "title": "Replica Symmetry and Replica Symmetry Breaking for the Traveling Salesperson Problem",
+  "year": "2018"
+ },
+ "arxiv:1808.09246": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann, Satya N. Majumdar, Grégory Schehr",
+  "long": "arxiv:1808.09246 [cond-mat.dis-nn]",
+  "title": "Ground state energy of noninteracting fermions with a random energy spectrum",
+  "year": "2018"
+ },
+ "arxiv:1808.10698": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:1808.10698 [cond-mat.stat-mech]",
+  "title": "Large Deviations of Convex Hulls of the \"True\" Self-Avoiding Random Walk",
+  "year": "2018"
+ },
+ "arxiv:1811.04816": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:1811.04816 [cond-mat.dis-nn]",
+  "title": "Large-deviation properties of the largest biconnected component for random graphs",
+  "year": "2018"
+ },
+ "arxiv:1901.05235": {
+  "authors": "Jörn Börjes, Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:1901.05235 [cond-mat.dis-nn]",
+  "title": "Large deviations of the length of the longest increasing subsequence of random permutations and random walks",
+  "year": "2019"
+ },
+ "arxiv:1907.00486": {
+  "authors": "J. Ricardo G. Mendonça, Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:1907.00486 [cond-mat.stat-mech]",
+  "title": "Asymptotic behavior of the length of the longest increasing subsequences of random walks",
+  "year": "2019"
+ },
+ "arxiv:1912.08778": {
+  "authors": "Alexander K Hartmann, Satya N Majumdar, Hendrik Schawe, Grégory Schehr",
+  "long": "arxiv:1912.08778 [cond-mat.stat-mech]",
+  "title": "The convex hull of the run-and-tumble particle in a plane",
+  "year": "2019"
+ },
+ "arxiv:2001.06877": {
+  "authors": "Hendrik Schawe, Laura Hernández",
+  "long": "arxiv:2001.06877 [physics.soc-ph]",
+  "title": "When open mindedness hinders consensus",
+  "year": "2020"
+ },
+ "arxiv:2003.03415": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:2003.03415 [physics.soc-ph]",
+  "title": "Large deviations of connected components in the stochastic block model",
+  "year": "2020"
+ },
+ "arxiv:2003.12847": {
+  "authors": "Phil Krabbe, Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:2003.12847 [cond-mat.dis-nn]",
+  "title": "How many longest increasing subsequences are there?",
+  "year": "2020"
+ },
+ "arxiv:2007.00432": {
+  "authors": "Hendrik Schawe, Laura Hernández",
+  "long": "arxiv:2007.00432 [physics.soc-ph]",
+  "title": "Collective effects of the cost of opinion change",
+  "year": "2020"
+ },
+ "arxiv:2009.01487": {
+  "authors": "David S. Dean, Satya N. Majumdar, Hendrik Schawe",
+  "long": "arxiv:2009.01487 [cond-mat.stat-mech]",
+  "title": "Position distribution in a generalised run and tumble process",
+  "year": "2020"
+ },
+ "arxiv:2010.00325": {
+  "authors": "Hendrik Schawe, Alexander K. Hartmann",
+  "long": "arxiv:2010.00325 [cond-mat.stat-mech]",
+  "title": "Large deviations of a random walk model with emerging territories",
+  "year": "2020"
+ },
+ "arxiv:2011.06668": {
+  "authors": "Satya N. Majumdar, Francesco Mori, Hendrik Schawe, Gregory Schehr",
+  "long": "arxiv:2011.06668 [cond-mat.stat-mech]",
+  "title": "Mean perimeter and area of the convex hull of a planar Brownian motion in the presence of resetting",
+  "year": "2020"
+ },
+ "arxiv:2102.10910": {
+  "authors": "Hendrik Schawe, Sylvain Fontaine, Laura Hernández",
+  "long": "arxiv:2102.10910 [physics.soc-ph]",
+  "title": "The bridges to consensus: Network effects in a bounded confidence opinion dynamics model",
+  "year": "2021"
+ },
+ "arxiv:2110.04188": {
+  "authors": "Alexei D. Chepelianskii, Satya N. Majumdar, Hendrik Schawe, Emmanuel Trizac",
+  "long": "arxiv:2110.04188 [cond-mat.stat-mech]",
+  "title": "One-dimensional Monte Carlo dynamics at zero temperature",
+  "year": "2021"
+ },
+ "arxiv:2111.12165": {
+  "authors": "Hendrik Schawe, Laura Hernández",
+  "long": "arxiv:2111.12165 [physics.soc-ph]",
+  "title": "Higher order interactions destroy phase transitions in Deffuant opinion dynamics model",
+  "year": "2021"
+ },
+ "arxiv:2112.08752": {
+  "authors": "Prashant Singh, Anupam Kundu, Satya N. Majumdar, Hendrik Schawe",
+  "long": "arxiv:2112.08752 [cond-mat.stat-mech]",
+  "title": "Mean area of the convex hull of a run and tumble particle in two dimensions",
+  "year": "2021"
+ },
+ "arxiv:2207.10488": {
+  "authors": "Alexei D. Chepelianskii, Satya N. Majumdar, Hendrik Schawe, Emmanuel Trizac",
+  "long": "arxiv:2207.10488 [cond-mat.stat-mech]",
+  "title": "Metropolis Monte Carlo sampling: convergence, localization transition and optimality",
+  "year": "2022"
+ },
+ "arxiv:2208.14393": {
+  "authors": "Hendrik Schawe, Mariano Gastón Beiró, J. Ignacio Alvarez-Hamelin, Dimitris Kotzinos, Laura Hernández",
+  "long": "arxiv:2208.14393 [physics.soc-ph]",
+  "title": "Who talks about what? Comparing the information treatment in traditional media with online discussions",
+  "year": "2022"
+ },
+ "arxiv:2208.14955": {
+  "authors": "P. Krabbe, H. Schawe, A. K. Hartmann",
+  "long": "arxiv:2208.14955 [cond-mat.dis-nn]",
+  "title": "Replica symmetry breaking for Ulam's problem",
+  "year": "2022"
+ },
+ "arxiv:2301.09233": {
+  "authors": "Rémi Perrier, Hendrik Schawe, Laura Hernández",
+  "long": "arxiv:2301.09233 [physics.soc-ph]",
+  "title": "On the side-effects of compromising: coupling agents' heterogeneity with network effects on a bounded confidence opinion dynamics model",
+  "year": "2023"
+ },
+ "arxiv:2303.08535": {
+  "authors": "Alexei D. Chepelianskii, Satya N. Majumdar, Hendrik Schawe, Emmanuel Trizac",
+  "long": "arxiv:2303.08535 [cond-mat.stat-mech]",
+  "title": "Singular relaxation of a random walk in a box with a Metropolis Monte Carlo dynamics",
+  "year": "2023"
+ },
+ "doi:10.1038/s41598-017-08531-8": {
+  "DOI": "10.1038/s41598-017-08531-8",
+  "article-number": "8040",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Norrenbrock",
+    "given": "Christoph"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Scientific Reports",
+  "is-referenced-by-count": 7,
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     8,
+     14
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2017,
+     8,
+     14
+    ]
+   ]
+  },
+  "title": "Ising Ferromagnets on Proximity Graphs with Varying Disorder of the Node Placement",
+  "volume": "7"
+ },
+ "doi:10.1038/s41598-020-64691-0": {
+  "DOI": "10.1038/s41598-020-64691-0",
+  "article-number": "8273",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hernández",
+    "given": "Laura"
+   }
+  ],
+  "container-title": "Scientific Reports",
+  "is-referenced-by-count": 22,
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     19
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     19
+    ]
+   ]
+  },
+  "title": "When open mindedness hinders consensus",
+  "volume": "10"
+ },
+ "doi:10.1038/s41598-020-70809-1": {
+  "DOI": "10.1038/s41598-020-70809-1",
+  "article-number": "13825",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hernández",
+    "given": "Laura"
+   }
+  ],
+  "container-title": "Scientific Reports",
+  "is-referenced-by-count": 10,
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     14
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     14
+    ]
+   ]
+  },
+  "title": "Collective effects of the cost of opinion change",
+  "volume": "10"
+ },
+ "doi:10.1038/s41598-023-30367-8": {
+  "DOI": "10.1038/s41598-023-30367-8",
+  "article-number": "3809",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Beiró",
+    "given": "Mariano G."
+   },
+   {
+    "family": "Alvarez-Hamelin",
+    "given": "J. Ignacio"
+   },
+   {
+    "family": "Kotzinos",
+    "given": "Dimitris"
+   },
+   {
+    "family": "Hernández",
+    "given": "Laura"
+   }
+  ],
+  "container-title": "Scientific Reports",
+  "is-referenced-by-count": 8,
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     7
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     7
+    ]
+   ]
+  },
+  "title": "Understanding who talks about what: comparison between the information treatment in traditional media and online discussions",
+  "volume": "13"
+ },
+ "doi:10.1038/s41598-023-50463-z": {
+  "DOI": "10.1038/s41598-023-50463-z",
+  "article-number": "241",
+  "author": [
+   {
+    "family": "Perrier",
+    "given": "Rémi"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hernández",
+    "given": "Laura"
+   }
+  ],
+  "container-title": "Scientific Reports",
+  "is-referenced-by-count": 9,
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     2
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     2
+    ]
+   ]
+  },
+  "title": "Phase coexistence in the fully heterogeneous Hegselmann–Krause opinion dynamics model",
+  "volume": "14"
+ },
+ "doi:10.1038/s42005-022-00807-4": {
+  "DOI": "10.1038/s42005-022-00807-4",
+  "article-number": "32",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hernández",
+    "given": "Laura"
+   }
+  ],
+  "container-title": "Communications Physics",
+  "is-referenced-by-count": 60,
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     31
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     31
+    ]
+   ]
+  },
+  "title": "Higher order interactions destroy phase transitions in Deffuant opinion dynamics model",
+  "volume": "5"
+ },
+ "doi:10.1088/1742-5468/ab7c5f": {
+  "DOI": "10.1088/1742-5468/ab7c5f",
+  "author": [
+   {
+    "family": "Hartmann",
+    "given": "Alexander K"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Schehr",
+    "given": "Grégory"
+   }
+  ],
+  "container-title": "Journal of Statistical Mechanics: Theory and Experiment",
+  "is-referenced-by-count": 45,
+  "page": "053401",
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     20
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     1
+    ]
+   ]
+  },
+  "title": "The convex hull of the run-and-tumble particle in a plane",
+  "volume": "2020"
+ },
+ "doi:10.1088/1742-5468/ad002d": {
+  "DOI": "10.1088/1742-5468/ad002d",
+  "author": [
+   {
+    "family": "Chepelianskii",
+    "given": "Alexei D"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Trizac",
+    "given": "Emmanuel"
+   }
+  ],
+  "container-title": "Journal of Statistical Mechanics: Theory and Experiment",
+  "is-referenced-by-count": 2,
+  "page": "123205",
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     12
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     1
+    ]
+   ]
+  },
+  "title": "Metropolis Monte Carlo sampling: convergence, localization transition and optimality",
+  "volume": "2023"
+ },
+ "doi:10.1088/1742-6596/1290/1/012029": {
+  "DOI": "10.1088/1742-6596/1290/1/012029",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K"
+   }
+  ],
+  "container-title": "Journal of Physics: Conference Series",
+  "is-referenced-by-count": 6,
+  "page": "012029",
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     1
+    ]
+   ]
+  },
+  "title": "Large Deviations of Convex Hulls of the “True” Self-Avoiding Random Walk",
+  "volume": "1290"
+ },
+ "doi:10.1088/1751-8121/ac2dc2": {
+  "DOI": "10.1088/1751-8121/ac2dc2",
+  "author": [
+   {
+    "family": "Chepelianskii",
+    "given": "Alexei D"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Trizac",
+    "given": "Emmanuel"
+   }
+  ],
+  "container-title": "Journal of Physics A: Mathematical and Theoretical",
+  "is-referenced-by-count": 2,
+  "page": "485001",
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     11,
+     4
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     11,
+     4
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     12,
+     3
+    ]
+   ]
+  },
+  "title": "One-dimensional Monte Carlo dynamics at zero temperature",
+  "volume": "54"
+ },
+ "doi:10.1088/1751-8121/ac62bb": {
+  "DOI": "10.1088/1751-8121/ac62bb",
+  "author": [
+   {
+    "family": "Singh",
+    "given": "Prashant"
+   },
+   {
+    "family": "Kundu",
+    "given": "Anupam"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   }
+  ],
+  "container-title": "Journal of Physics A: Mathematical and Theoretical",
+  "is-referenced-by-count": 20,
+  "page": "225001",
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     11
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     11
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     6,
+     7
+    ]
+   ]
+  },
+  "title": "Mean area of the convex hull of a run and tumble particle in two dimensions",
+  "volume": "55"
+ },
+ "doi:10.1088/1751-8121/acd829": {
+  "DOI": "10.1088/1751-8121/acd829",
+  "author": [
+   {
+    "family": "Chepelianskii",
+    "given": "Alexei D"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Trizac",
+    "given": "Emmanuel"
+   }
+  ],
+  "container-title": "Journal of Physics A: Mathematical and Theoretical",
+  "is-referenced-by-count": 1,
+  "page": "255003",
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     23
+    ]
+   ]
+  },
+  "title": "Singular relaxation of a random walk in a box with a Metropolis Monte Carlo dynamics",
+  "volume": "56"
+ },
+ "doi:10.1103/PhysRevB.107.064208": {
+  "DOI": "10.1103/physrevb.107.064208",
+  "article-number": "064208",
+  "author": [
+   {
+    "family": "Krabbe",
+    "given": "Phil"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review B",
+  "is-referenced-by-count": 7,
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     24
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     24
+    ]
+   ]
+  },
+  "title": "Replica symmetry breaking for Ulam's problem",
+  "volume": "107"
+ },
+ "doi:10.1103/PhysRevE.100.032135": {
+  "DOI": "10.1103/physreve.100.032135",
+  "article-number": "032135",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Jha",
+    "given": "Jitesh Kumar"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 2,
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     9,
+     23
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     9,
+     23
+    ]
+   ]
+  },
+  "title": "Replica symmetry and replica symmetry breaking for the traveling salesperson problem",
+  "volume": "100"
+ },
+ "doi:10.1103/PhysRevE.101.032102": {
+  "DOI": "10.1103/physreve.101.032102",
+  "article-number": "032102",
+  "author": [
+   {
+    "family": "Mendonça",
+    "given": "J. Ricardo G."
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 4,
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     4
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     4
+    ]
+   ]
+  },
+  "title": "Asymptotic behavior of the length of the longest increasing subsequences of random walks",
+  "volume": "101"
+ },
+ "doi:10.1103/PhysRevE.101.062109": {
+  "DOI": "10.1103/physreve.101.062109",
+  "article-number": "062109",
+  "author": [
+   {
+    "family": "Krabbe",
+    "given": "Phil"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 6,
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     2
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     2
+    ]
+   ]
+  },
+  "title": "Number of longest increasing subsequences",
+  "volume": "101"
+ },
+ "doi:10.1103/PhysRevE.102.052108": {
+  "DOI": "10.1103/physreve.102.052108",
+  "article-number": "052108",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 3,
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     5
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     5
+    ]
+   ]
+  },
+  "title": "Large deviations of connected components in the stochastic block model",
+  "volume": "102"
+ },
+ "doi:10.1103/PhysRevE.102.062141": {
+  "DOI": "10.1103/physreve.102.062141",
+  "article-number": "062141",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 2,
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     23
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     23
+    ]
+   ]
+  },
+  "title": "Large deviations of a random walk model with emerging territories",
+  "volume": "102"
+ },
+ "doi:10.1103/PhysRevE.103.012130": {
+  "DOI": "10.1103/physreve.103.012130",
+  "article-number": "012130",
+  "author": [
+   {
+    "family": "Dean",
+    "given": "David S."
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N."
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 36,
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     25
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     25
+    ]
+   ]
+  },
+  "title": "Position distribution in a generalized run-and-tumble process",
+  "volume": "103"
+ },
+ "doi:10.1103/PhysRevE.103.022135": {
+  "DOI": "10.1103/physreve.103.022135",
+  "article-number": "022135",
+  "author": [
+   {
+    "family": "Majumdar",
+    "given": "Satya N."
+   },
+   {
+    "family": "Mori",
+    "given": "Francesco"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Schehr",
+    "given": "Grégory"
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 38,
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     22
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     22
+    ]
+   ]
+  },
+  "title": "Mean perimeter and area of the convex hull of a planar Brownian motion in the presence of resetting",
+  "volume": "103"
+ },
+ "doi:10.1103/PhysRevE.96.062101": {
+  "DOI": "10.1103/physreve.96.062101",
+  "article-number": "062101",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 13,
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     12,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2017,
+     12,
+     1
+    ]
+   ]
+  },
+  "title": "Convex hulls of random walks in higher dimensions: A large-deviation study",
+  "volume": "96"
+ },
+ "doi:10.1103/PhysRevE.97.062159": {
+  "DOI": "10.1103/physreve.97.062159",
+  "article-number": "062159",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 18,
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     29
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     29
+    ]
+   ]
+  },
+  "title": "Large deviations of convex hulls of self-avoiding random walks",
+  "volume": "97"
+ },
+ "doi:10.1103/PhysRevE.99.042104": {
+  "DOI": "10.1103/physreve.99.042104",
+  "article-number": "042104",
+  "author": [
+   {
+    "family": "Börjes",
+    "given": "Jörn"
+   },
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "Physical Review E",
+  "is-referenced-by-count": 14,
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     2
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     2
+    ]
+   ]
+  },
+  "title": "Large deviations of the length of the longest increasing subsequence of random permutations and random walks",
+  "volume": "99"
+ },
+ "doi:10.1103/PhysRevResearch.3.023208": {
+  "DOI": "10.1103/physrevresearch.3.023208",
+  "article-number": "023208",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Fontaine",
+    "given": "Sylvain"
+   },
+   {
+    "family": "Hernández",
+    "given": "Laura"
+   }
+  ],
+  "container-title": "Physical Review Research",
+  "is-referenced-by-count": 31,
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     14
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     14
+    ]
+   ]
+  },
+  "title": "When network bridges foster consensus. Bounded confidence models in networked societies",
+  "volume": "3"
+ },
+ "doi:10.1140/epjb/e2019-90667-y": {
+  "DOI": "10.1140/epjb/e2019-90667-y",
+  "article-number": "73",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "The European Physical Journal B",
+  "is-referenced-by-count": 15,
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     4
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     3
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     4
+    ]
+   ]
+  },
+  "title": "Large-deviation properties of the largest biconnected component for random graphs",
+  "volume": "92"
+ },
+ "doi:10.1209/0295-5075/113/30004": {
+  "DOI": "10.1209/0295-5075/113/30004",
+  "article-number": "113_30004",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K"
+   }
+  ],
+  "container-title": "Europhysics Letters",
+  "is-referenced-by-count": 13,
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     2,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2016,
+     2,
+     25
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     2,
+     1
+    ]
+   ]
+  },
+  "title": "Phase transitions of Traveling Salesperson problems solved with linear programming and cutting planes",
+  "volume": "113"
+ },
+ "doi:10.1209/0295-5075/124/40005": {
+  "DOI": "10.1209/0295-5075/124/40005",
+  "article-number": "124_40005",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K"
+   },
+   {
+    "family": "Majumdar",
+    "given": "Satya N"
+   },
+   {
+    "family": "Schehr",
+    "given": "Grégory"
+   }
+  ],
+  "container-title": "Europhysics Letters",
+  "is-referenced-by-count": 13,
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     11
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     11
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     11,
+     15
+    ]
+   ]
+  },
+  "title": "Ground-state energy of noninteracting fermions with a random energy spectrum",
+  "volume": "124"
+ },
+ "doi:10.1371/journal.pone.0215309": {
+  "DOI": "10.1371/journal.pone.0215309",
+  "author": [
+   {
+    "family": "Schawe",
+    "given": "Hendrik"
+   },
+   {
+    "family": "Bleim",
+    "given": "Roman"
+   },
+   {
+    "family": "Hartmann",
+    "given": "Alexander K."
+   }
+  ],
+  "container-title": "PLOS ONE",
+  "is-referenced-by-count": 7,
+  "page": "e0215309",
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     19
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     19
+    ]
+   ]
+  },
+  "title": "Phase transitions of the typical algorithmic complexity of the random satisfiability problem studied with linear programming",
+  "volume": "14"
+ }
+}
